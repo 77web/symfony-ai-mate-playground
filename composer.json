@@ -15,7 +15,8 @@
         "symfony/yaml": "8.1.*"
     },
     "require-dev": {
-        "symfony/ai-mate": "^0.10.0"
+        "symfony/ai-mate": "^0.10.0",
+        "symfony/web-profiler-bundle": "8.1.*"
     },
     "config": {
         "allow-plugins": {
